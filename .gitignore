@@ -3,3 +3,6 @@ __pycache__/
 .pytest_cache/
 .env*
 knowledge/user_notes/
+
+# Security & cache hygiene
+security-artifacts/
